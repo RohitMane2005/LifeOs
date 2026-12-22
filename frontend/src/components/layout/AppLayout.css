@@ -1,0 +1,6 @@
+/* AppLayout specific overrides — mostly handled by base.css */
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}

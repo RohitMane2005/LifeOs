@@ -1,0 +1,96 @@
+/* =============================================
+   Header Styles — Warm Editorial Aesthetic
+   ============================================= */
+
+.header-menu-btn {
+  display: none;
+  padding: var(--space-1);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  background: transparent;
+  cursor: pointer;
+}
+
+.header-menu-btn:hover {
+  background: var(--color-hover);
+}
+
+.header-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 6px 12px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+  color: var(--text-tertiary);
+  font-size: var(--text-xs);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+  max-width: 340px;
+  flex: 1;
+}
+
+.header-search-wrap:hover {
+  border-color: var(--border-default);
+  color: var(--text-secondary);
+}
+
+.header-search-icon {
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.header-search-text {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-kbd {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-default);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-left: auto;
+}
+
+.header-date-pill {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  font-weight: 500;
+  padding: 4px 10px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-full);
+}
+
+.header-quick-add {
+  font-size: var(--text-xs);
+  padding: 6px 12px;
+}
+
+@media (max-width: 768px) {
+  .header-menu-btn {
+    display: block;
+    margin-right: var(--space-3);
+  }
+
+  .header-search-wrap {
+    display: none;
+  }
+}
